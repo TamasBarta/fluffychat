@@ -16,6 +16,7 @@ import '../config/themes.dart';
 Future<void> showQrCodeViewer(BuildContext context, String content) =>
     showDialog(
       context: context,
+      useRootNavigator: false,
       builder: (context) => QrCodeViewer(content: content),
     );
 
